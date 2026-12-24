@@ -101,6 +101,11 @@ O espaço só é liberado quando você **esvazia o Lixo**. O app não deixa move
 - **O histórico fica só no seu Mac** e guarda nomes e tamanhos de pastas, nunca o conteúdo. Para apagar, abra **O que cresceu** e use o menu **⋯**.
 - **Duplicados** procura arquivos de 1 MB ou mais. Use **Pastas ignoradas** para deixar uma pasta de fora.
 
+## Créditos e licença
+Criado por [Luiz0604](https://github.com/Luiz0604) e [Claude](https://claude.com/claude-code), a IA da Anthropic.
+
+Distribuído sob a [licença MIT](LICENSE): você pode usar, modificar e redistribuir, desde que mantenha o aviso com os créditos.
+
 ---
 
 # English
@@ -197,3 +202,8 @@ Space is only freed when you **empty the Trash**. The app will not move essentia
 - **“Não identificado”** (Unidentified) in the overview covers virtual memory, Time Machine snapshots and folders macOS did not let the app read.
 - **The history stays on your Mac.** It stores folder names and sizes, never file contents. To erase it, open **O que cresceu** and use the **⋯** menu.
 - **Duplicados** looks at files of 1 MB or more. Use **Pastas ignoradas** (Ignored folders) to leave a folder out.
+
+## Credits and license
+Created by [Luiz0604](https://github.com/Luiz0604) and [Claude](https://claude.com/claude-code), Anthropic's AI.
+
+Released under the [MIT License](LICENSE): you may use, modify and redistribute it, as long as you keep the notice with the credits.
